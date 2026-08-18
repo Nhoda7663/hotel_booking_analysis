@@ -16,6 +16,7 @@ Which months experience higher booking and cancellation activity?
 Which countries contribute the most cancellations?
 How does pricing relate to cancellation behavior?
 Which booking channels are most commonly used by customers?
+
 **🛠️ Tools & Technologies**
 Python
 Pandas – Data cleaning and analysis
@@ -23,6 +24,7 @@ Matplotlib – Data visualization
 Seaborn – Data visualization
 Jupyter Notebook – Analysis environment
 GitHub – Project documentation and version control
+
 **🔍 Analysis Performed**
 1. Reservation Cancellation Analysis
 
