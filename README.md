@@ -66,6 +66,7 @@ Pricing	Higher ADR is associated with higher cancellations
 Top Cancellation Country	Portugal
 Major Booking Channel	Online Travel Agencies
 OTA Contribution	Around 46%
+
 **💡 Business Recommendations**
 
 Based on the analysis, the following recommendations were identified:
